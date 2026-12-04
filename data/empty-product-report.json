@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "products": {
   "af-nikkor-28mm-f14d-ed": {
    "product_id": "af-nikkor-28mm-f14d-ed",
@@ -1380,10 +1380,10 @@
    "min_price": 40,
    "max_price": 300,
    "config_fingerprint": "72c22f7a3a7f721f",
-   "zero_result_streak": 166,
+   "zero_result_streak": 3,
    "first_probed": "2026-07-30",
-   "last_probed": "2026-08-27",
-   "probe_count": 3,
+   "last_probed": "2026-12-04",
+   "probe_count": 4,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -1463,7 +1463,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikkorex Zoom 35",
-     "total": 24,
+     "total": 22,
      "sample_titles": [
       "Nikon - Nikkorex 35 Zoom Camera - Original Magazine Ad - 1965",
       "Nikon Nikkorex Zoom35 Instruction Manual Reprint",
@@ -1494,6 +1494,16 @@
     },
     {
      "date": "2026-08-27",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_delivery_country",
+      "no_query_exclusions",
+      "no_condition"
+     ]
+    },
+    {
+     "date": "2026-12-04",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only",
@@ -2379,10 +2389,10 @@
    "min_price": 20,
    "max_price": 150,
    "config_fingerprint": "2b9f85dbd999ed89",
-   "zero_result_streak": 88,
+   "zero_result_streak": 102,
    "first_probed": "2026-07-31",
-   "last_probed": "2026-11-20",
-   "probe_count": 9,
+   "last_probed": "2026-12-04",
+   "probe_count": 10,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -2437,10 +2447,10 @@
      "name": "no_category",
      "description_ko": "category_ids 제거 — 다른 eBay 카테고리에 올라온 매물 포함",
      "query": "Nikon EM body -lens -nikkor -filter -hood -cap",
-     "total": 251,
+     "total": 254,
      "sample_titles": [
       "Nikon EM 35mm SLR Film Camera Body Untested",
-      "【EXC+5】 Nikon EM Black SLR 35mm Film Camera Body w/ Genuine Strap from Japan 544",
+      "▶️[ Near Mint ] Nikon EM 35mm SLR Film Camera Body #3161124",
       "Nikon EM SLR Camera used with strap body only."
      ],
      "error": null
@@ -2459,7 +2469,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon EM",
-     "total": 1624,
+     "total": 1658,
      "sample_titles": [
       "Booklet Camera Nikon EM Photo Guide Help Lighting Angles Etc. How To Use Book",
       "Nikon EM Photo Guide Manual (EN) 7207041 system brochure lens accessory",
@@ -2549,6 +2559,15 @@
       "no_category",
       "no_query_exclusions"
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_category",
+      "no_query_exclusions"
+     ]
     }
    ]
   },
@@ -2560,10 +2579,10 @@
    "min_price": 5000,
    "max_price": 30000,
    "config_fingerprint": "8bdb6943fa6704c8",
-   "zero_result_streak": 257,
+   "zero_result_streak": 271,
    "first_probed": "2026-07-31",
-   "last_probed": "2026-11-20",
-   "probe_count": 9,
+   "last_probed": "2026-12-04",
+   "probe_count": 10,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -2635,10 +2654,10 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon F High Speed",
-     "total": 87,
+     "total": 83,
      "sample_titles": [
-      "🔥Sigma High-Speed Zoom Multi-Coated Zoom f/3.5 f=80~200mm 62MM Lens For Nikon🔥",
       "Sigma High-Speed Multi-Coated Lens 1:3.5~4 f=80~200mm Good Condition, Free Ship",
+      "🔥Sigma High-Speed Zoom Multi-Coated Zoom f/3.5 f=80~200mm 62MM Lens For Nikon🔥",
       "[Exc+5] SIGMA HIGH-SPEED f/3.5-4 80-200mm ZOOM-C, MF, Nikon F mount, From Japan"
      ],
      "error": null
@@ -2718,6 +2737,14 @@
       "core_query_only",
       "no_category"
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_category"
+     ]
     }
    ]
   },
@@ -2729,10 +2756,10 @@
    "min_price": 350,
    "max_price": 1500,
    "config_fingerprint": "a407ff526149c655",
-   "zero_result_streak": 257,
+   "zero_result_streak": 271,
    "first_probed": "2026-07-31",
-   "last_probed": "2026-11-20",
-   "probe_count": 9,
+   "last_probed": "2026-12-04",
+   "probe_count": 10,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -2887,6 +2914,14 @@
       "core_query_only",
       "no_category"
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_category"
+     ]
     }
    ]
   },
@@ -2898,10 +2933,10 @@
    "min_price": 300,
    "max_price": 2500,
    "config_fingerprint": "c947872f1e1f7650",
-   "zero_result_streak": 246,
+   "zero_result_streak": 260,
    "first_probed": "2026-07-31",
-   "last_probed": "2026-11-20",
-   "probe_count": 9,
+   "last_probed": "2026-12-04",
+   "probe_count": 10,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -2955,11 +2990,11 @@
      "name": "no_category",
      "description_ko": "category_ids 제거 — 다른 eBay 카테고리에 올라온 매물 포함",
      "query": "Nikon F2/T body -lens -nikkor -filter -hood -cap",
-     "total": 22,
+     "total": 23,
      "sample_titles": [
       "Nikon F2T Titan 35mm Camera Body, Black, without Prism DE-1 (T)",
-      "[MINT w/Case] Nikon F2T Titan Engraved Titanium Photomic A F2A DP-11 Body JAPAN",
-      "Nikon F2T Titan Black Name Eye Level 35mm Film Camera Body from JAPAN Exc++"
+      "[Top MINT] Nikon F2T F2 Titan Name Body Only No Finder 35mm SLR Film From JAPAN",
+      "[MINT w/Case] Nikon F2T Titan Engraved Titanium Photomic A F2A DP-11 Body JAPAN"
      ],
      "error": null
     },
@@ -2975,7 +3010,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon F2/T",
-     "total": 62,
+     "total": 60,
      "sample_titles": [
       "HB-40 Bayonet Lens Hood for NIKON AF-S NIKKOR 24-70mm f/2.=t=",
       "Nikon Pistol Grip Connecting Cord for F F2 F2S F2SB F2A F2T F2AS AR-6 AR6",
@@ -3051,6 +3086,14 @@
     },
     {
      "date": "2026-11-20",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_category"
+     ]
+    },
+    {
+     "date": "2026-12-04",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only",
@@ -3168,10 +3211,10 @@
    "min_price": 150,
    "max_price": 800,
    "config_fingerprint": "ee7d07478dd4e66e",
-   "zero_result_streak": 263,
+   "zero_result_streak": 277,
    "first_probed": "2026-07-31",
-   "last_probed": "2026-11-20",
-   "probe_count": 9,
+   "last_probed": "2026-12-04",
+   "probe_count": 10,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -3245,7 +3288,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon F3AF",
-     "total": 216,
+     "total": 215,
      "sample_titles": [
       "How to Select & use Nikon Cameras FA, FE, FE2, FG, FM2, EM, F3, F3AF, F3T, F3HP",
       "NIKON SYSTEM POSTER CHART ACCESSORY GUIDE F3 F3T F3AF FA FE2 FM2•40YR COLLECTION",
@@ -3326,6 +3369,14 @@
       "core_query_only",
       "no_category"
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_category"
+     ]
     }
    ]
   },
@@ -3337,10 +3388,10 @@
    "min_price": 2500,
    "max_price": 10000,
    "config_fingerprint": "4b3be15318482616",
-   "zero_result_streak": 257,
+   "zero_result_streak": 271,
    "first_probed": "2026-07-31",
-   "last_probed": "2026-11-20",
-   "probe_count": 9,
+   "last_probed": "2026-12-04",
+   "probe_count": 10,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -3481,6 +3532,13 @@
      "suspects": [
       "core_query_only"
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
     }
    ]
   },
@@ -3492,10 +3550,10 @@
    "min_price": 800,
    "max_price": 4000,
    "config_fingerprint": "cd0f28e0fcd356f5",
-   "zero_result_streak": 143,
+   "zero_result_streak": 157,
    "first_probed": "2026-07-31",
-   "last_probed": "2026-11-20",
-   "probe_count": 9,
+   "last_probed": "2026-12-04",
+   "probe_count": 10,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -3549,11 +3607,11 @@
      "name": "no_category",
      "description_ko": "category_ids 제거 — 다른 eBay 카테고리에 올라온 매물 포함",
      "query": "Nikon F3P body -lens -nikkor -filter -hood -cap",
-     "total": 12,
+     "total": 14,
      "sample_titles": [
       "Nikon F3P Professional 35mm Film SLR Camera Body MF-18 from Japan D1022",
-      "Nikon F3P Press Body Black 35mm Film Camera Professional SLR Vintage M0922",
-      "Nikon F3P Press Professional 35mm SLR Film Camera Body from Japan D1018"
+      "Nikon F3P HP High Eyepoint 35mm SLR Film Camera Body",
+      "[Mint]Nikon F3P HP Press 35mm Film Camera SLR Black Body From JAPAN #K0306-1"
      ],
      "error": null
     },
@@ -3569,11 +3627,11 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon F3P",
-     "total": 159,
+     "total": 161,
      "sample_titles": [
       "NIKON F3 F3T F3P F3AF F3 Limited Camera Service Repair Manual Part List PDF READ",
       "Vivitar Auto Thyristor 2600D SHOE MOUNTS FLASH.NIKON F3,F3HP,F3P,F3T & Digitals",
-      "Nikon F3 Motor Drive Cap Replacement Spare Cover Fits for F3 F3T F3HP F3P"
+      "Nikon F3 F3T F3HP F3P Aluminum Drive Cap Replacement Motor Cover Anodized Black"
      ],
      "error": null
     }
@@ -3645,6 +3703,14 @@
     },
     {
      "date": "2026-11-20",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_category"
+     ]
+    },
+    {
+     "date": "2026-12-04",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only",
