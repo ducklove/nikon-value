@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "products": {
   "af-nikkor-28mm-f14d-ed": {
    "product_id": "af-nikkor-28mm-f14d-ed",
@@ -1686,10 +1686,10 @@
    "min_price": 100,
    "max_price": 500,
    "config_fingerprint": "83b9f9e629286abe",
-   "zero_result_streak": 87,
+   "zero_result_streak": 101,
    "first_probed": "2026-07-30",
-   "last_probed": "2026-11-23",
-   "probe_count": 8,
+   "last_probed": "2026-12-07",
+   "probe_count": 9,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -1761,7 +1761,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon D2Hs",
-     "total": 8,
+     "total": 6,
      "sample_titles": [
       "Nikon D2H/D2Hs/D2X/D2Xs Apron Bottom Rubber Unit NEW Genuine Part. 1C998-451",
       "Nikon D2hs 4.1 Megapixel Digital SLR Camera Body AS IS PARTS/REPAIR",
@@ -1826,6 +1826,14 @@
     },
     {
      "date": "2026-11-23",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_delivery_country"
+     ]
+    },
+    {
+     "date": "2026-12-07",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only",
