@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "products": {
   "af-nikkor-28mm-f14d-ed": {
    "product_id": "af-nikkor-28mm-f14d-ed",
@@ -4104,10 +4104,10 @@
    "min_price": 20,
    "max_price": 500,
    "config_fingerprint": "e6959634c7ee2aec",
-   "zero_result_streak": 31,
+   "zero_result_streak": 3,
    "first_probed": "2026-08-01",
-   "last_probed": "2026-11-04",
-   "probe_count": 5,
+   "last_probed": "2026-12-09",
+   "probe_count": 6,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -4162,11 +4162,11 @@
      "name": "no_category",
      "description_ko": "category_ids 제거 — 다른 eBay 카테고리에 올라온 매물 포함",
      "query": "Nikon FG -FG-20 -FG20 -lens -nikkor -filter -hood -cap -Objektiv -für -for -mount -Bajonett -Tamron -Sigma -Vivitar -Tokina -Danubia",
-     "total": 193,
+     "total": 165,
      "sample_titles": [
-      "Nikon D750 D610 D7200 FG F80 D90 EM Camera DK-20C -5.0D Diopter Genuine Japan",
       "Nikon FG Back Film Door Replacement Part, USED GOOD CONDITION",
-      "Nikon eyecup eyecup for Nikon EM FG etc. eyepiece cup camera accessories"
+      "Laterna Magica Nikon FG Günter Richter Book Handbook German",
+      "211099 Nikon FG Focus Screen Repair Part Used"
      ],
      "error": null
     },
@@ -4186,7 +4186,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon FG",
-     "total": 1009,
+     "total": 1037,
      "sample_titles": [
       "Nikon FG Rewind Shaft  (JYPd5)",
       "Nikon FG Instruction Manual #G528",
@@ -4235,6 +4235,15 @@
     },
     {
      "date": "2026-11-04",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_category",
+      "no_query_exclusions"
+     ]
+    },
+    {
+     "date": "2026-12-09",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only",
