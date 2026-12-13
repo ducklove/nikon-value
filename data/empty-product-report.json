@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-13",
  "products": {
   "af-nikkor-28mm-f14d-ed": {
    "product_id": "af-nikkor-28mm-f14d-ed",
@@ -4870,10 +4870,10 @@
    "min_price": 200,
    "max_price": 1500,
    "config_fingerprint": "80be43c167e2694e",
-   "zero_result_streak": 101,
+   "zero_result_streak": 3,
    "first_probed": "2026-08-13",
-   "last_probed": "2026-11-19",
-   "probe_count": 8,
+   "last_probed": "2026-12-13",
+   "probe_count": 9,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -4919,11 +4919,11 @@
      "name": "no_price_window",
      "description_ko": "가격창 제거 — min_price..max_price 밖의 매물 포함",
      "query": "Nikon F Photomic Tn body -lens -nikkor -filter -hood -cap -NASA",
-     "total": 6,
+     "total": 4,
      "sample_titles": [
       "Nikon F Photomic TN 35mm Film Camera Body, Chrome (Body Only)",
-      "Nikon F Photomic TN 35mm Film SLR Camera Body, Chrome (Japan)",
-      "-Nikon F Photomic TN SLR Camera Body Chrome-READ(7301)"
+      "-Nikon F Photomic TN SLR Camera Body Chrome-READ(7301)",
+      "Nikon F Photomic TN 35mm Film Camera Body (Meter Inoperative) #52051"
      ],
      "error": null
     },
@@ -4947,11 +4947,11 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon F Photomic Tn",
-     "total": 71,
+     "total": 61,
      "sample_titles": [
-      "Nikon Photomic TN Finder for Nikon F Instruction Manual Reprint",
-      "NIKON F PHOTOMIC FTN, TN  METER PRISM  BATTERY ADAPTER",
-      "Kenko 2X Coversion Lens Auto Tele Plus for Nikon F Photomic TN Nikomat TN"
+      "1967 Nikon F Camera Vintage Print Ad Career Camera Photography Photomic TN",
+      "Kenko 2X Coversion Lens Auto Tele Plus for Nikon F Photomic TN Nikomat TN",
+      "Nikon Photomic TN Finder for Nikon F Instruction Manual Reprint"
      ],
      "error": null
     }
@@ -5015,6 +5015,14 @@
     },
     {
      "date": "2026-11-19",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_price_window"
+     ]
+    },
+    {
+     "date": "2026-12-13",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only",
