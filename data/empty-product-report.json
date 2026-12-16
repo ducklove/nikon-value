@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-16",
  "products": {
   "af-nikkor-28mm-f14d-ed": {
    "product_id": "af-nikkor-28mm-f14d-ed",
@@ -9,10 +9,10 @@
    "min_price": 1200,
    "max_price": 4500,
    "config_fingerprint": "639aac8ecbc2aeff",
-   "zero_result_streak": 265,
+   "zero_result_streak": 279,
    "first_probed": "2026-07-29",
-   "last_probed": "2026-12-02",
-   "probe_count": 10,
+   "last_probed": "2026-12-16",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -81,23 +81,16 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon AF Nikkor 28mm",
-     "total": 527,
+     "total": 536,
      "sample_titles": [
+      "EMPTY BOX for Nikon AF Nikkor 28mm f/2.8 D Lens",
       "Camera Lens cap for Nikon Nikkor AF 20mm 24mm 28mm 35mm 50mm 85 mm 105mm 135mm",
-      "UV Protective Filter for Nikon Nikkor AF 50mm f1.8, 28mm 24mm f2.8 35mm f2 lens",
-      "Camera Bayonet Lens Hood Compatible with Nikon Model Lens Hood HB"
+      "Camera Lens cap for Nikon Nikkor AF 20mm 24mm 28mm 35mm 50mm 85 mm 105mm 135mm"
      ],
      "error": null
     }
    ],
    "history": [
-    {
-     "date": "2026-07-29",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
     {
      "date": "2026-08-12",
      "verdict": "constraint_suspects",
@@ -160,6 +153,13 @@
      "suspects": [
       "core_query_only"
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
     }
    ]
   },
@@ -171,10 +171,10 @@
    "min_price": 200,
    "max_price": 700,
    "config_fingerprint": "f0ad9fb999eb9a72",
-   "zero_result_streak": 276,
+   "zero_result_streak": 290,
    "first_probed": "2026-07-29",
-   "last_probed": "2026-12-02",
-   "probe_count": 10,
+   "last_probed": "2026-12-16",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -243,23 +243,16 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon AF-P 70-300mm",
-     "total": 1647,
+     "total": 1776,
      "sample_titles": [
       "A&R UV Filter For Nikon AF-P 18-55mm DX NIKKOR 70-300mm D3500 D5600 D3400 D810",
-      "Replacement LB-77 Lens Hood Shade for Nikon AF-P DX NIKKOR 70-300mm f4.5-6.3G ED",
-      "JJC Bayonet Lens Hood for Nikon AF-P DX NIKKOR 70-300mm f/4.5-6.3G ED AS HB-77"
+      "JJC Bayonet Lens Hood for Nikon AF-P DX NIKKOR 70-300mm f/4.5-6.3G ED AS HB-77",
+      "JJC Lens Hood for Nikon AF-P DX NIKKOR 70-300mm f/4.5-6.3G ED replaces HB-77"
      ],
      "error": null
     }
    ],
    "history": [
-    {
-     "date": "2026-07-29",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
     {
      "date": "2026-08-12",
      "verdict": "constraint_suspects",
@@ -322,6 +315,13 @@
      "suspects": [
       "core_query_only"
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
     }
    ]
   },
@@ -333,10 +333,10 @@
    "min_price": 60000,
    "max_price": 180000,
    "config_fingerprint": "fab91e8197b3f8da",
-   "zero_result_streak": 269,
+   "zero_result_streak": 283,
    "first_probed": "2026-07-29",
-   "last_probed": "2026-12-02",
-   "probe_count": 10,
+   "last_probed": "2026-12-16",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -405,22 +405,14 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon Fisheye Nikkor 6mm",
-     "total": 2,
+     "total": 1,
      "sample_titles": [
-      "Nikon 5.6/6 mm Fisheye Nikkor 220 circa 1970. clean with finder",
       "Nikon Fisheye-Nikkor 6mm F2.8 Ai Lens (1977) Repair Manual Reprint"
      ],
      "error": null
     }
    ],
    "history": [
-    {
-     "date": "2026-07-29",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
     {
      "date": "2026-08-12",
      "verdict": "constraint_suspects",
@@ -483,6 +475,13 @@
      "suspects": [
       "core_query_only"
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
     }
    ]
   },
@@ -494,10 +493,10 @@
    "min_price": 8000,
    "max_price": 50000,
    "config_fingerprint": "bc1c98e3c22a15b6",
-   "zero_result_streak": 269,
+   "zero_result_streak": 283,
    "first_probed": "2026-07-29",
-   "last_probed": "2026-12-02",
-   "probe_count": 10,
+   "last_probed": "2026-12-16",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -577,13 +576,6 @@
    ],
    "history": [
     {
-     "date": "2026-07-29",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
-    {
      "date": "2026-08-12",
      "verdict": "constraint_suspects",
      "suspects": [
@@ -645,6 +637,13 @@
      "suspects": [
       "core_query_only"
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
     }
    ]
   },
@@ -656,17 +655,16 @@
    "min_price": 30000,
    "max_price": 70000,
    "config_fingerprint": "b2087187f481aae8",
-   "zero_result_streak": 269,
+   "zero_result_streak": 283,
    "first_probed": "2026-07-29",
-   "last_probed": "2026-12-02",
-   "probe_count": 10,
+   "last_probed": "2026-12-16",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
    "verdict_ko": "특정 제약을 풀자 매물이 나타났다",
    "suspects": [
-    "core_query_only",
-    "no_query_exclusions"
+    "core_query_only"
    ],
    "probes": [
     {
@@ -721,10 +719,8 @@
      "name": "no_query_exclusions",
      "description_ko": "q의 `-제외어` 제거 — 제외어가 과했는지 확인",
      "query": "Nikon Nikkor 13mm f/5.6",
-     "total": 1,
-     "sample_titles": [
-      "Nikon AI-S 5.6/13 mm Nikkor RARE circa 1978 Very Clean Dream Lens"
-     ],
+     "total": 0,
+     "sample_titles": [],
      "error": null
     },
     {
@@ -735,19 +731,12 @@
      "sample_titles": [
       "52mm Pro1-D MRC Multi-Resistant UV filter Nikon 1 NIKKOR VR 6.7-13mm f/3.5-5.6",
       "52mm Pro1-D MRC Multi-Resistant UV filter Nikon 1 NIKKOR VR 6.7-13mm f/3.5-5.6",
-      "Nippon Kogaku Cine-Nikkor 13mm f/1.9 D-Mount | 16mm Movie Camera Lens from Japan"
+      "Nippon Kogaku Cine-Nikkor 13mm f/1.9 D Mount Lens for 16mm Movie Camera Japan"
      ],
      "error": null
     }
    ],
    "history": [
-    {
-     "date": "2026-07-29",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
     {
      "date": "2026-08-12",
      "verdict": "constraint_suspects",
@@ -812,6 +801,13 @@
      "suspects": [
       "core_query_only",
       "no_query_exclusions"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
      ]
     }
    ]
