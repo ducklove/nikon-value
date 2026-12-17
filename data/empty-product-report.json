@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "products": {
   "af-nikkor-28mm-f14d-ed": {
    "product_id": "af-nikkor-28mm-f14d-ed",
@@ -1518,16 +1518,17 @@
    "min_price": 1000,
    "max_price": 8000,
    "config_fingerprint": "a62c1eb49bf3a531",
-   "zero_result_streak": 265,
+   "zero_result_streak": 279,
    "first_probed": "2026-07-30",
-   "last_probed": "2026-12-03",
-   "probe_count": 10,
+   "last_probed": "2026-12-17",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
    "verdict_ko": "특정 제약을 풀자 매물이 나타났다",
    "suspects": [
-    "core_query_only"
+    "core_query_only",
+    "no_price_window"
    ],
    "probes": [
     {
@@ -1566,8 +1567,11 @@
      "name": "no_price_window",
      "description_ko": "가격창 제거 — min_price..max_price 밖의 매물 포함",
      "query": "Nikon I rangefinder -lens -nikkor -filter -hood -cap",
-     "total": 0,
-     "sample_titles": [],
+     "total": 2,
+     "sample_titles": [
+      "Nikon COOLSHOT 40i Golf Laser Rangefinder from Japan",
+      "Good Condition Nikon COOLSHOT 20i GII Slope Adjusting Golf Rangefinder from Japa"
+     ],
      "error": null
     },
     {
@@ -1590,7 +1594,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon I",
-     "total": 1643,
+     "total": 1719,
      "sample_titles": [
       "Sandisk SD Extreme PRO 32 64 128 256 GB 512GB 1TB Memory Card Nikon Canon UHS-I",
       "Camera cap Protective for Nikon Nikonos I II III IV-A V with 35mm W-Nikkor Lens",
@@ -1600,14 +1604,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-07-30",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only",
-      "no_price_window"
-     ]
-    },
     {
      "date": "2026-08-13",
      "verdict": "constraint_suspects",
@@ -1670,6 +1666,14 @@
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_price_window"
      ]
     }
    ]
@@ -1846,16 +1850,17 @@
    "min_price": 300,
    "max_price": 2000,
    "config_fingerprint": "7ca0d2d3e8b0ffda",
-   "zero_result_streak": 263,
+   "zero_result_streak": 277,
    "first_probed": "2026-07-30",
-   "last_probed": "2026-12-03",
-   "probe_count": 10,
+   "last_probed": "2026-12-17",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
    "verdict_ko": "특정 제약을 풀자 매물이 나타났다",
    "suspects": [
-    "core_query_only"
+    "core_query_only",
+    "no_query_exclusions"
    ],
    "probes": [
     {
@@ -1910,15 +1915,17 @@
      "name": "no_query_exclusions",
      "description_ko": "q의 `-제외어` 제거 — 제외어가 과했는지 확인",
      "query": "Nikon E2 E2S DSLR body",
-     "total": 0,
-     "sample_titles": [],
+     "total": 1,
+     "sample_titles": [
+      "Nikon E2s 1st Digital Full Frame Camera body."
+     ],
      "error": null
     },
     {
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon E2 E2S",
-     "total": 5,
+     "total": 6,
      "sample_titles": [
       "2x Red+BK Soft Shutter Release Button f/ Nikon Df M2 Fuji X20 X10 X-E2S STX-2",
       "Silver Soft Shutter Release Button 2PC f Fujifilm X-E2S X-E3 X-E2 Nikon Df M2 F3",
@@ -1928,14 +1935,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-07-30",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only",
-      "no_query_exclusions"
-     ]
-    },
     {
      "date": "2026-08-13",
      "verdict": "constraint_suspects",
@@ -1999,6 +1998,14 @@
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_query_exclusions"
      ]
     }
    ]
@@ -2112,10 +2119,10 @@
    "min_price": 500,
    "max_price": 2500,
    "config_fingerprint": "3e5ece76df217dd4",
-   "zero_result_streak": 263,
+   "zero_result_streak": 277,
    "first_probed": "2026-07-30",
-   "last_probed": "2026-12-03",
-   "probe_count": 10,
+   "last_probed": "2026-12-17",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -2194,13 +2201,6 @@
    ],
    "history": [
     {
-     "date": "2026-07-30",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
-    {
      "date": "2026-08-13",
      "verdict": "constraint_suspects",
      "suspects": [
@@ -2258,6 +2258,13 @@
     },
     {
      "date": "2026-12-03",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
+    },
+    {
+     "date": "2026-12-17",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only"
