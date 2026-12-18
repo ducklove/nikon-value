@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "products": {
   "af-nikkor-28mm-f14d-ed": {
    "product_id": "af-nikkor-28mm-f14d-ed",
@@ -2400,10 +2400,10 @@
    "min_price": 20,
    "max_price": 150,
    "config_fingerprint": "2b9f85dbd999ed89",
-   "zero_result_streak": 102,
+   "zero_result_streak": 116,
    "first_probed": "2026-07-31",
-   "last_probed": "2026-12-04",
-   "probe_count": 10,
+   "last_probed": "2026-12-18",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -2458,11 +2458,11 @@
      "name": "no_category",
      "description_ko": "category_ids 제거 — 다른 eBay 카테고리에 올라온 매물 포함",
      "query": "Nikon EM body -lens -nikkor -filter -hood -cap",
-     "total": 254,
+     "total": 252,
      "sample_titles": [
-      "Nikon EM 35mm SLR Film Camera Body Untested",
+      "[EXC+5] Nikon EM 35mm Film SLR Camera Body Black Japan #3194589",
       "▶️[ Near Mint ] Nikon EM 35mm SLR Film Camera Body #3161124",
-      "Nikon EM SLR Camera used with strap body only."
+      "Nikon EM 35mm SLR Film Camera Body Untested"
      ],
      "error": null
     },
@@ -2470,9 +2470,11 @@
      "name": "no_query_exclusions",
      "description_ko": "q의 `-제외어` 제거 — 제외어가 과했는지 확인",
      "query": "Nikon EM body",
-     "total": 1,
+     "total": 4,
      "sample_titles": [
-      "▶️【N MINT】 Nikkor Ai-s Ais 50mm f1.8 Lens + Nikon EM Body w/Strap from JAPAN J00"
+      "Nikon EM Black NIKKOR Ai 135mm F3.5 Body and Lens Set",
+      "Nikon EM Black NEW NIKKOR 135mm F2.8 Body Lens Set",
+      "Nikon EM ZOOM-NIKKOR 43-86mm F3.5 Body and Lens Set"
      ],
      "error": null
     },
@@ -2480,25 +2482,16 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon EM",
-     "total": 1658,
+     "total": 1685,
      "sample_titles": [
       "Booklet Camera Nikon EM Photo Guide Help Lighting Angles Etc. How To Use Book",
-      "Nikon EM Photo Guide Manual (EN) 7207041 system brochure lens accessory",
-      "Used Nikon EM Photo guide Brochure n O31126"
+      "Nikon EM Photo Guide Genuine (EN)  system brochure booklet",
+      "Nikon EM Photo Guide Manual (EN) 7207041 system brochure lens accessory"
      ],
      "error": null
     }
    ],
    "history": [
-    {
-     "date": "2026-07-31",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only",
-      "no_category",
-      "no_query_exclusions"
-     ]
-    },
     {
      "date": "2026-08-14",
      "verdict": "constraint_suspects",
@@ -2579,6 +2572,15 @@
       "no_category",
       "no_query_exclusions"
      ]
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_category",
+      "no_query_exclusions"
+     ]
     }
    ]
   },
@@ -2590,10 +2592,10 @@
    "min_price": 5000,
    "max_price": 30000,
    "config_fingerprint": "8bdb6943fa6704c8",
-   "zero_result_streak": 271,
+   "zero_result_streak": 285,
    "first_probed": "2026-07-31",
-   "last_probed": "2026-12-04",
-   "probe_count": 10,
+   "last_probed": "2026-12-18",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -2665,25 +2667,16 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon F High Speed",
-     "total": 83,
+     "total": 85,
      "sample_titles": [
-      "Sigma High-Speed Multi-Coated Lens 1:3.5~4 f=80~200mm Good Condition, Free Ship",
       "🔥Sigma High-Speed Zoom Multi-Coated Zoom f/3.5 f=80~200mm 62MM Lens For Nikon🔥",
+      "Sigma High-Speed Multi-Coated Lens 1:3.5~4 f=80~200mm Good Condition, Free Ship",
       "[Exc+5] SIGMA HIGH-SPEED f/3.5-4 80-200mm ZOOM-C, MF, Nikon F mount, From Japan"
      ],
      "error": null
     }
    ],
    "history": [
-    {
-     "date": "2026-07-31",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only",
-      "no_category",
-      "no_price_window"
-     ]
-    },
     {
      "date": "2026-08-14",
      "verdict": "constraint_suspects",
@@ -2751,6 +2744,14 @@
     },
     {
      "date": "2026-12-04",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_category"
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only",
@@ -2767,10 +2768,10 @@
    "min_price": 350,
    "max_price": 1500,
    "config_fingerprint": "a407ff526149c655",
-   "zero_result_streak": 271,
+   "zero_result_streak": 285,
    "first_probed": "2026-07-31",
-   "last_probed": "2026-12-04",
-   "probe_count": 10,
+   "last_probed": "2026-12-18",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -2824,7 +2825,7 @@
      "name": "no_category",
      "description_ko": "category_ids 제거 — 다른 eBay 카테고리에 올라온 매물 포함",
      "query": "Nikon F2A 25th Anniversary -manual -brochure -case -strap -finder",
-     "total": 3,
+     "total": 5,
      "sample_titles": [
       "RARE Nikon F2A 25th Anniversary SLR camera in matching box EXC F2 DP-11",
       "25th Anniversary [MINT S/N 801xxx] Nikon F2 Photomic A F2A Film Camera FromJAPAN",
@@ -2844,7 +2845,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon F2A 25th Anniversary",
-     "total": 4,
+     "total": 6,
      "sample_titles": [
       "RARE Nikon F2A 25th Anniversary SLR camera in matching box EXC F2 DP-11",
       "25th Anniversary [MINT S/N 801xxx] Nikon F2 Photomic A F2A Film Camera FromJAPAN",
@@ -2854,14 +2855,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-07-31",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only",
-      "no_category"
-     ]
-    },
     {
      "date": "2026-08-14",
      "verdict": "constraint_suspects",
@@ -2928,6 +2921,14 @@
     },
     {
      "date": "2026-12-04",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_category"
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only",
@@ -2944,10 +2945,10 @@
    "min_price": 300,
    "max_price": 2500,
    "config_fingerprint": "c947872f1e1f7650",
-   "zero_result_streak": 260,
+   "zero_result_streak": 274,
    "first_probed": "2026-07-31",
-   "last_probed": "2026-12-04",
-   "probe_count": 10,
+   "last_probed": "2026-12-18",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -3001,11 +3002,11 @@
      "name": "no_category",
      "description_ko": "category_ids 제거 — 다른 eBay 카테고리에 올라온 매물 포함",
      "query": "Nikon F2/T body -lens -nikkor -filter -hood -cap",
-     "total": 23,
+     "total": 21,
      "sample_titles": [
       "Nikon F2T Titan 35mm Camera Body, Black, without Prism DE-1 (T)",
-      "[Top MINT] Nikon F2T F2 Titan Name Body Only No Finder 35mm SLR Film From JAPAN",
-      "[MINT w/Case] Nikon F2T Titan Engraved Titanium Photomic A F2A DP-11 Body JAPAN"
+      "Nikon F2 T F2T Titan with Name 35mm SLR Film Camera Body From JP Exc+++",
+      "Nikon F2T Titan Black Name Eye Level 35mm Film Camera Body from JAPAN Exc++"
      ],
      "error": null
     },
@@ -3021,7 +3022,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon F2/T",
-     "total": 60,
+     "total": 56,
      "sample_titles": [
       "HB-40 Bayonet Lens Hood for NIKON AF-S NIKKOR 24-70mm f/2.=t=",
       "Nikon Pistol Grip Connecting Cord for F F2 F2S F2SB F2A F2T F2AS AR-6 AR6",
@@ -3031,14 +3032,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-07-31",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only",
-      "no_category"
-     ]
-    },
     {
      "date": "2026-08-14",
      "verdict": "constraint_suspects",
@@ -3105,6 +3098,14 @@
     },
     {
      "date": "2026-12-04",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_category"
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only",
@@ -3222,10 +3223,10 @@
    "min_price": 150,
    "max_price": 800,
    "config_fingerprint": "ee7d07478dd4e66e",
-   "zero_result_streak": 277,
+   "zero_result_streak": 291,
    "first_probed": "2026-07-31",
-   "last_probed": "2026-12-04",
-   "probe_count": 10,
+   "last_probed": "2026-12-18",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -3279,7 +3280,7 @@
      "name": "no_category",
      "description_ko": "category_ids 제거 — 다른 eBay 카테고리에 올라온 매물 포함",
      "query": "Nikon F3AF body -lens -nikkor -filter -hood -cap",
-     "total": 7,
+     "total": 9,
      "sample_titles": [
       "Nikon F3 AF Film Camera Body",
       "Nikon F3 AF Body with HP Finder",
@@ -3299,7 +3300,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon F3AF",
-     "total": 215,
+     "total": 222,
      "sample_titles": [
       "How to Select & use Nikon Cameras FA, FE, FE2, FG, FM2, EM, F3, F3AF, F3T, F3HP",
       "NIKON SYSTEM POSTER CHART ACCESSORY GUIDE F3 F3T F3AF FA FE2 FM2•40YR COLLECTION",
@@ -3309,14 +3310,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-07-31",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only",
-      "no_category"
-     ]
-    },
     {
      "date": "2026-08-14",
      "verdict": "constraint_suspects",
@@ -3388,6 +3381,14 @@
       "core_query_only",
       "no_category"
      ]
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_category"
+     ]
     }
    ]
   },
@@ -3399,10 +3400,10 @@
    "min_price": 2500,
    "max_price": 10000,
    "config_fingerprint": "4b3be15318482616",
-   "zero_result_streak": 271,
+   "zero_result_streak": 285,
    "first_probed": "2026-07-31",
-   "last_probed": "2026-12-04",
-   "probe_count": 10,
+   "last_probed": "2026-12-18",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -3482,13 +3483,6 @@
    ],
    "history": [
     {
-     "date": "2026-07-31",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
-    {
      "date": "2026-08-14",
      "verdict": "constraint_suspects",
      "suspects": [
@@ -3550,6 +3544,13 @@
      "suspects": [
       "core_query_only"
      ]
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
     }
    ]
   },
@@ -3561,10 +3562,10 @@
    "min_price": 800,
    "max_price": 4000,
    "config_fingerprint": "cd0f28e0fcd356f5",
-   "zero_result_streak": 157,
+   "zero_result_streak": 171,
    "first_probed": "2026-07-31",
-   "last_probed": "2026-12-04",
-   "probe_count": 10,
+   "last_probed": "2026-12-18",
+   "probe_count": 11,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -3618,11 +3619,11 @@
      "name": "no_category",
      "description_ko": "category_ids 제거 — 다른 eBay 카테고리에 올라온 매물 포함",
      "query": "Nikon F3P body -lens -nikkor -filter -hood -cap",
-     "total": 14,
+     "total": 22,
      "sample_titles": [
-      "Nikon F3P Professional 35mm Film SLR Camera Body MF-18 from Japan D1022",
-      "Nikon F3P HP High Eyepoint 35mm SLR Film Camera Body",
-      "[Mint]Nikon F3P HP Press 35mm Film Camera SLR Black Body From JAPAN #K0306-1"
+      "Nikon F3P F3 P Press HP DE-5 35mm SLR Film Camera Body Rare Japan [Mint]",
+      "Nikon F3P Press Body HP Finder Film SLR Camera w/ Genuine Pro Strap",
+      "Nikon F3P Press HP Black 35mm Film SLR Camera Body"
      ],
      "error": null
     },
@@ -3638,24 +3639,16 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon F3P",
-     "total": 161,
+     "total": 190,
      "sample_titles": [
+      "Nikon F3 Motor Drive Cap Replacement Spare Cover Fits for F3 F3T F3HP F3P",
       "NIKON F3 F3T F3P F3AF F3 Limited Camera Service Repair Manual Part List PDF READ",
-      "Vivitar Auto Thyristor 2600D SHOE MOUNTS FLASH.NIKON F3,F3HP,F3P,F3T & Digitals",
-      "Nikon F3 F3T F3HP F3P Aluminum Drive Cap Replacement Motor Cover Anodized Black"
+      "Vivitar Auto Thyristor 2600D SHOE MOUNTS FLASH.NIKON F3,F3HP,F3P,F3T & Digitals"
      ],
      "error": null
     }
    ],
    "history": [
-    {
-     "date": "2026-07-31",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only",
-      "no_category"
-     ]
-    },
     {
      "date": "2026-08-14",
      "verdict": "constraint_suspects",
@@ -3722,6 +3715,14 @@
     },
     {
      "date": "2026-12-04",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_category"
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only",
