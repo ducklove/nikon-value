@@ -1,20 +1,6 @@
 {
  "runs": [
   {
-   "started_at": "2026-10-16T03:39:21+00:00",
-   "products_processed": 331,
-   "products_failed": 0,
-   "ebay_search_calls": 353,
-   "ebay_http_requests": 389,
-   "ebay_rate_limited": 0,
-   "ebay_diagnostic_probes": 0,
-   "llm_calls": 0,
-   "llm_cache_hits": 0,
-   "llm_cache_misses": 0,
-   "max_price_expansions": 22,
-   "duration_seconds": 322.81
-  },
-  {
    "started_at": "2026-10-16T10:57:00+00:00",
    "products_processed": 331,
    "products_failed": 0,
@@ -2799,6 +2785,20 @@
    "llm_cache_misses": 0,
    "max_price_expansions": 26,
    "duration_seconds": 299.48
+  },
+  {
+   "started_at": "2026-12-22T13:39:44+00:00",
+   "products_processed": 331,
+   "products_failed": 0,
+   "ebay_search_calls": 353,
+   "ebay_http_requests": 416,
+   "ebay_rate_limited": 0,
+   "ebay_diagnostic_probes": 0,
+   "llm_calls": 0,
+   "llm_cache_hits": 0,
+   "llm_cache_misses": 0,
+   "max_price_expansions": 22,
+   "duration_seconds": 317.45
   }
  ]
 }
