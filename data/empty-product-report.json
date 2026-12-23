@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "products": {
   "af-nikkor-28mm-f14d-ed": {
    "product_id": "af-nikkor-28mm-f14d-ed",
@@ -4108,10 +4108,10 @@
    "min_price": 20,
    "max_price": 500,
    "config_fingerprint": "e6959634c7ee2aec",
-   "zero_result_streak": 3,
+   "zero_result_streak": 17,
    "first_probed": "2026-08-01",
-   "last_probed": "2026-12-09",
-   "probe_count": 6,
+   "last_probed": "2026-12-23",
+   "probe_count": 7,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -4166,11 +4166,11 @@
      "name": "no_category",
      "description_ko": "category_ids 제거 — 다른 eBay 카테고리에 올라온 매물 포함",
      "query": "Nikon FG -FG-20 -FG20 -lens -nikkor -filter -hood -cap -Objektiv -für -for -mount -Bajonett -Tamron -Sigma -Vivitar -Tokina -Danubia",
-     "total": 165,
+     "total": 158,
      "sample_titles": [
       "Nikon FG Back Film Door Replacement Part, USED GOOD CONDITION",
-      "Laterna Magica Nikon FG Günter Richter Book Handbook German",
-      "211099 Nikon FG Focus Screen Repair Part Used"
+      "211097 Nikon FG Rewind Knob and Shaft Repair Part Used",
+      "Nikon Camera FG Instruction Manual Black and White early"
      ],
      "error": null
     },
@@ -4182,7 +4182,7 @@
      "sample_titles": [
       "Vivitar 75-205mm f3.8 Macro Focusing Zoom Lens Nikon FG + UV-Haze Filter  B752",
       "Tamron 70-210mm f/3.8-4 Camera Zoom Lens previously used on Nikon FG w/Caps",
-      "Albinar 52mm camera lens for Nikon FG camera"
+      "Image 2X Teleconverter Lens Fits Nikon FG Lens Tested"
      ],
      "error": null
     },
@@ -4190,7 +4190,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon FG",
-     "total": 1037,
+     "total": 991,
      "sample_titles": [
       "Nikon FG Rewind Shaft  (JYPd5)",
       "Nikon FG Instruction Manual #G528",
@@ -4248,6 +4248,15 @@
     },
     {
      "date": "2026-12-09",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_category",
+      "no_query_exclusions"
+     ]
+    },
+    {
+     "date": "2026-12-23",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only",
