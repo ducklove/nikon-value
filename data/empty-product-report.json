@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-30",
  "products": {
   "af-nikkor-28mm-f14d-ed": {
    "product_id": "af-nikkor-28mm-f14d-ed",
@@ -9,10 +9,10 @@
    "min_price": 1200,
    "max_price": 4500,
    "config_fingerprint": "639aac8ecbc2aeff",
-   "zero_result_streak": 279,
+   "zero_result_streak": 293,
    "first_probed": "2026-07-29",
-   "last_probed": "2026-12-16",
-   "probe_count": 11,
+   "last_probed": "2026-12-30",
+   "probe_count": 12,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -81,7 +81,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon AF Nikkor 28mm",
-     "total": 536,
+     "total": 527,
      "sample_titles": [
       "EMPTY BOX for Nikon AF Nikkor 28mm f/2.8 D Lens",
       "Camera Lens cap for Nikon Nikkor AF 20mm 24mm 28mm 35mm 50mm 85 mm 105mm 135mm",
@@ -91,13 +91,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-08-12",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
     {
      "date": "2026-08-26",
      "verdict": "constraint_suspects",
@@ -160,6 +153,13 @@
      "suspects": [
       "core_query_only"
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
     }
    ]
   },
@@ -171,10 +171,10 @@
    "min_price": 200,
    "max_price": 700,
    "config_fingerprint": "f0ad9fb999eb9a72",
-   "zero_result_streak": 290,
+   "zero_result_streak": 304,
    "first_probed": "2026-07-29",
-   "last_probed": "2026-12-16",
-   "probe_count": 11,
+   "last_probed": "2026-12-30",
+   "probe_count": 12,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -243,23 +243,16 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon AF-P 70-300mm",
-     "total": 1776,
+     "total": 1740,
      "sample_titles": [
       "A&R UV Filter For Nikon AF-P 18-55mm DX NIKKOR 70-300mm D3500 D5600 D3400 D810",
-      "JJC Bayonet Lens Hood for Nikon AF-P DX NIKKOR 70-300mm f/4.5-6.3G ED AS HB-77",
-      "JJC Lens Hood for Nikon AF-P DX NIKKOR 70-300mm f/4.5-6.3G ED replaces HB-77"
+      "Reversible Lens Hood for Nikon AF-P DX NIKKOR 70-300mm f/4.5-6.3G Black ABS USA",
+      "JJC Bayonet Lens Hood for Nikon AF-P DX NIKKOR 70-300mm f/4.5-6.3G ED AS HB-77"
      ],
      "error": null
     }
    ],
    "history": [
-    {
-     "date": "2026-08-12",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
     {
      "date": "2026-08-26",
      "verdict": "constraint_suspects",
@@ -322,6 +315,13 @@
      "suspects": [
       "core_query_only"
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
     }
    ]
   },
@@ -333,10 +333,10 @@
    "min_price": 60000,
    "max_price": 180000,
    "config_fingerprint": "fab91e8197b3f8da",
-   "zero_result_streak": 283,
+   "zero_result_streak": 297,
    "first_probed": "2026-07-29",
-   "last_probed": "2026-12-16",
-   "probe_count": 11,
+   "last_probed": "2026-12-30",
+   "probe_count": 12,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -414,13 +414,6 @@
    ],
    "history": [
     {
-     "date": "2026-08-12",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
-    {
      "date": "2026-08-26",
      "verdict": "constraint_suspects",
      "suspects": [
@@ -482,6 +475,13 @@
      "suspects": [
       "core_query_only"
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
     }
    ]
   },
@@ -493,10 +493,10 @@
    "min_price": 8000,
    "max_price": 50000,
    "config_fingerprint": "bc1c98e3c22a15b6",
-   "zero_result_streak": 283,
+   "zero_result_streak": 297,
    "first_probed": "2026-07-29",
-   "last_probed": "2026-12-16",
-   "probe_count": 11,
+   "last_probed": "2026-12-30",
+   "probe_count": 12,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -565,23 +565,16 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon F NASA",
-     "total": 4,
+     "total": 3,
      "sample_titles": [
-      "VTG Authentic 1980s NASA Space Shuttle Nikon F3 Camera Film Poster Japan",
       "NEW w/ NASA Paperwork Vintage NIKON Type D Focusing Screen for the  F3 Camera",
-      "NASA Nikon F3 Big Camera 250 Exposure Magazine Film Back Made for Space Shuttle"
+      "NASA Nikon F3 Big Camera 250 Exposure Magazine Film Back Made for Space Shuttle",
+      "RARE NASA Nikon F5 Camera Body MF28 with Bracket Plate Cue Cards Exposure Data"
      ],
      "error": null
     }
    ],
    "history": [
-    {
-     "date": "2026-08-12",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
     {
      "date": "2026-08-26",
      "verdict": "constraint_suspects",
@@ -644,6 +637,13 @@
      "suspects": [
       "core_query_only"
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
     }
    ]
   },
@@ -655,10 +655,10 @@
    "min_price": 30000,
    "max_price": 70000,
    "config_fingerprint": "b2087187f481aae8",
-   "zero_result_streak": 283,
+   "zero_result_streak": 297,
    "first_probed": "2026-07-29",
-   "last_probed": "2026-12-16",
-   "probe_count": 11,
+   "last_probed": "2026-12-30",
+   "probe_count": 12,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -727,7 +727,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon Nikkor 13mm",
-     "total": 46,
+     "total": 42,
      "sample_titles": [
       "52mm Pro1-D MRC Multi-Resistant UV filter Nikon 1 NIKKOR VR 6.7-13mm f/3.5-5.6",
       "52mm Pro1-D MRC Multi-Resistant UV filter Nikon 1 NIKKOR VR 6.7-13mm f/3.5-5.6",
@@ -737,13 +737,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-08-12",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
     {
      "date": "2026-08-26",
      "verdict": "constraint_suspects",
@@ -805,6 +798,13 @@
     },
     {
      "date": "2026-12-16",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
+    },
+    {
+     "date": "2026-12-30",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only"
