@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "products": {
   "af-nikkor-28mm-f14d-ed": {
    "product_id": "af-nikkor-28mm-f14d-ed",
@@ -1518,10 +1518,10 @@
    "min_price": 1000,
    "max_price": 8000,
    "config_fingerprint": "a62c1eb49bf3a531",
-   "zero_result_streak": 279,
+   "zero_result_streak": 293,
    "first_probed": "2026-07-30",
-   "last_probed": "2026-12-17",
-   "probe_count": 11,
+   "last_probed": "2026-12-31",
+   "probe_count": 12,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -1570,7 +1570,7 @@
      "total": 2,
      "sample_titles": [
       "Nikon COOLSHOT 40i Golf Laser Rangefinder from Japan",
-      "Good Condition Nikon COOLSHOT 20i GII Slope Adjusting Golf Rangefinder from Japa"
+      "Fair Condition Nikon COOLSHOT 40i GII G2 Golf Laser Rangefinder from Japan"
      ],
      "error": null
     },
@@ -1594,7 +1594,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon I",
-     "total": 1719,
+     "total": 1714,
      "sample_titles": [
       "Sandisk SD Extreme PRO 32 64 128 256 GB 512GB 1TB Memory Card Nikon Canon UHS-I",
       "Camera cap Protective for Nikon Nikonos I II III IV-A V with 35mm W-Nikkor Lens",
@@ -1604,13 +1604,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-08-13",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
     {
      "date": "2026-08-27",
      "verdict": "constraint_suspects",
@@ -1670,6 +1663,14 @@
     },
     {
      "date": "2026-12-17",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_price_window"
+     ]
+    },
+    {
+     "date": "2026-12-31",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only",
@@ -1850,10 +1851,10 @@
    "min_price": 300,
    "max_price": 2000,
    "config_fingerprint": "7ca0d2d3e8b0ffda",
-   "zero_result_streak": 277,
+   "zero_result_streak": 291,
    "first_probed": "2026-07-30",
-   "last_probed": "2026-12-17",
-   "probe_count": 11,
+   "last_probed": "2026-12-31",
+   "probe_count": 12,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -1936,14 +1937,6 @@
    ],
    "history": [
     {
-     "date": "2026-08-13",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only",
-      "no_query_exclusions"
-     ]
-    },
-    {
      "date": "2026-08-27",
      "verdict": "constraint_suspects",
      "suspects": [
@@ -2002,6 +1995,14 @@
     },
     {
      "date": "2026-12-17",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_query_exclusions"
+     ]
+    },
+    {
+     "date": "2026-12-31",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only",
@@ -2119,10 +2120,10 @@
    "min_price": 500,
    "max_price": 2500,
    "config_fingerprint": "3e5ece76df217dd4",
-   "zero_result_streak": 277,
+   "zero_result_streak": 291,
    "first_probed": "2026-07-30",
-   "last_probed": "2026-12-17",
-   "probe_count": 11,
+   "last_probed": "2026-12-31",
+   "probe_count": 12,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -2201,13 +2202,6 @@
    ],
    "history": [
     {
-     "date": "2026-08-13",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
-    {
      "date": "2026-08-27",
      "verdict": "constraint_suspects",
      "suspects": [
@@ -2265,6 +2259,13 @@
     },
     {
      "date": "2026-12-17",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
+    },
+    {
+     "date": "2026-12-31",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only"
