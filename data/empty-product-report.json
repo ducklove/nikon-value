@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "products": {
   "af-nikkor-28mm-f14d-ed": {
    "product_id": "af-nikkor-28mm-f14d-ed",
@@ -4270,10 +4270,10 @@
    "min_price": 3000,
    "max_price": 40000,
    "config_fingerprint": "027d45a271365735",
-   "zero_result_streak": 280,
+   "zero_result_streak": 294,
    "first_probed": "2026-08-01",
-   "last_probed": "2026-12-19",
-   "probe_count": 11,
+   "last_probed": "2027-01-02",
+   "probe_count": 12,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -4342,7 +4342,7 @@
      "name": "core_query_only",
      "description_ko": "q를 모델명만 남기고 모든 제약 해제 — eBay에 매물 자체가 있는지 확인",
      "query": "Nikon Fisheye",
-     "total": 1930,
+     "total": 1921,
      "sample_titles": [
       "INSERT 74mm designed for Nikon 8-15mm fisheye lens",
       "INSERT 62mm designed for Nikon 10.5 & 16mm fisheye lens",
@@ -4352,13 +4352,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-08-15",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
     {
      "date": "2026-08-29",
      "verdict": "constraint_suspects",
@@ -4417,6 +4410,13 @@
     },
     {
      "date": "2026-12-19",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
+    },
+    {
+     "date": "2027-01-02",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only"
@@ -4546,10 +4546,10 @@
    "min_price": 10000,
    "max_price": 40000,
    "config_fingerprint": "ec6654104ee93979",
-   "zero_result_streak": 171,
+   "zero_result_streak": 185,
    "first_probed": "2026-08-01",
-   "last_probed": "2026-12-19",
-   "probe_count": 11,
+   "last_probed": "2027-01-02",
+   "probe_count": 12,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -4630,14 +4630,6 @@
    ],
    "history": [
     {
-     "date": "2026-08-15",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only",
-      "no_query_exclusions"
-     ]
-    },
-    {
      "date": "2026-08-29",
      "verdict": "constraint_suspects",
      "suspects": [
@@ -4708,6 +4700,14 @@
       "core_query_only",
       "no_query_exclusions"
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only",
+      "no_query_exclusions"
+     ]
     }
    ]
   },
@@ -4719,10 +4719,10 @@
    "min_price": 50000,
    "max_price": 200000,
    "config_fingerprint": "59c7cb745902f007",
-   "zero_result_streak": 286,
+   "zero_result_streak": 300,
    "first_probed": "2026-08-01",
-   "last_probed": "2026-12-19",
-   "probe_count": 11,
+   "last_probed": "2027-01-02",
+   "probe_count": 12,
    "inconclusive_streak": 0,
    "next_probe_after_days": 14,
    "verdict": "constraint_suspects",
@@ -4800,13 +4800,6 @@
    ],
    "history": [
     {
-     "date": "2026-08-15",
-     "verdict": "constraint_suspects",
-     "suspects": [
-      "core_query_only"
-     ]
-    },
-    {
      "date": "2026-08-29",
      "verdict": "constraint_suspects",
      "suspects": [
@@ -4864,6 +4857,13 @@
     },
     {
      "date": "2026-12-19",
+     "verdict": "constraint_suspects",
+     "suspects": [
+      "core_query_only"
+     ]
+    },
+    {
+     "date": "2027-01-02",
      "verdict": "constraint_suspects",
      "suspects": [
       "core_query_only"
